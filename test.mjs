@@ -31,8 +31,19 @@ const initial = ["Alpha", "Beta", "Gamma"].map((title) => ({
   genres: [],
   rating: 7,
 }));
+const { chapters } = await import("./app/collections.ts");
 globalThis.fetch = async (url) => {
   const title = new URL(url, "http://localhost").searchParams.get("list");
+  const chapter = chapters.find((c) => c.name === title);
+  if (chapter)
+    return Response.json(
+      chapter.ids.map((id, i) => ({
+        ...initial[0],
+        type: "Series",
+        title: i ? title + i : title,
+        id: "tv-" + id,
+      })),
+    );
   return Response.json([
     { ...initial[0], type: "Series", title, id: "tv-1438" },
   ]);
@@ -56,6 +67,17 @@ const click = (name) => fireEvent.click(screen.getByRole("button", { name }));
 await screen.findByText("weekly");
 
 await screen.findByText("Crime and consequences", { selector: "strong" });
+await waitFor(() =>
+  assert.equal(
+    document.querySelectorAll(".lifetime .rail .showTile").length,
+    50,
+  ),
+);
+assert.equal(document.querySelectorAll(".lifetime .rail").length, 1);
+assert.equal(
+  document.querySelectorAll(".lifetime button[aria-pressed]").length,
+  0,
+);
 click("Watchlist · Crime and consequences");
 click("Rank · Crime and consequences");
 screen.getByText("How was Crime and consequences?");

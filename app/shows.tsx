@@ -6,7 +6,12 @@ import type { Film } from "./model";
 type Card = (film: Film, wide?: boolean) => ReactNode;
 function Shelf({ list, card }: { list: string; card: Card }) {
   const weekly = list === "weekly";
-  const title = weekly ? "Top 10 this week" : list;
+  const collection = list === "lifetime";
+  const title = collection
+    ? "50 shows to watch in your lifetime"
+    : weekly
+      ? "Top 10 this week"
+      : list;
   const rail = useRef<HTMLDivElement>(null);
   const root = useRef<HTMLElement>(null);
   const [active, activate] = useState(weekly);
@@ -32,21 +37,28 @@ function Shelf({ list, card }: { list: string; card: Card }) {
     if (!active) return;
     const c = new AbortController();
     status("loading");
-    fetch("/api/shows?" + new URLSearchParams({ list }), { signal: c.signal })
-      .then(async (r) => {
-        if (!r.ok) throw Error();
-        const data = await r.json();
+    async function load() {
+      const batches = collection ? chapters.map((c) => c.name) : [list];
+      const results: Film[] = [];
+      for (const name of batches) {
+        const response = await fetch(
+          "/api/shows?" + new URLSearchParams({ list: name }),
+          { signal: c.signal },
+        );
+        if (!response.ok) throw Error();
+        const data: Film[] = await response.json();
         if (!data.length) throw Error();
-        if (!c.signal.aborted) {
-          update(data);
-          status("ready");
-        }
-      })
-      .catch(() => {
-        if (!c.signal.aborted) status("error");
-      });
+        if (c.signal.aborted) return;
+        results.push(...data);
+        update([...results]);
+        status("ready");
+      }
+    }
+    load().catch(() => {
+      if (!c.signal.aborted) status("error");
+    });
     return () => c.abort();
-  }, [active, list, retry]);
+  }, [active, list, retry, collection]);
 
   return (
     <section
@@ -55,7 +67,7 @@ function Shelf({ list, card }: { list: string; card: Card }) {
       ref={root}
     >
       <div className="rowTitle">
-        <h3>{title}</h3>
+        {collection ? <h2>{title}</h2> : <h3>{title}</h3>}
         {[-1, 1].map((n) => (
           <button
             className="circle"
@@ -105,7 +117,7 @@ function Shelf({ list, card }: { list: string; card: Card }) {
 }
 export function Shows({ card, ranked }: { card: Card; ranked: Film[] }) {
   const [genre, filter] = useState("");
-  const [chapter, choose] = useState(0);
+
   const ids = new Set(ranked.map((f) => f.id));
   const count = chapters
     .flatMap((c) => c.ids)
@@ -138,21 +150,10 @@ export function Shows({ card, ranked }: { card: Card; ranked: Film[] }) {
           {names.slice(0, 2).map(row)}
           <section className="lifetime">
             <small>REEL COLLECTION</small>
-            <h2>50 shows to watch in your lifetime</h2>
+
             <p>{count} of 50 ranked</p>
             <progress value={count} max={50} aria-label="Collection progress" />
-            <div className="chapters">
-              {chapters.map((c, i) => (
-                <button
-                  key={c.name}
-                  aria-pressed={chapter === i}
-                  onClick={() => choose(i)}
-                >
-                  {c.name}
-                </button>
-              ))}
-            </div>
-            {row(chapters[chapter].name)}
+            {row("lifetime")}
           </section>
           {names.slice(2).map(row)}
         </>
