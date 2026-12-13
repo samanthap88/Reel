@@ -1214,3 +1214,5 @@ html:has(.detailOverlay[open]) {
 .rankLine strong{width:40px;height:40px;font-size:14px}
 }
 @media(max-width:390px){.listSwitcher button svg{display:none}}
+.lifetime .showTile{padding-top:24px}
+.chartRank{position:absolute;top:0;left:2px;color:#ffac98;font-weight:800;font-size:13px;pointer-events:none}

@@ -1,6 +1,7 @@
 import { useRef, useEffect, useState, type ReactNode } from "react";
 import { ChevronLeft, ChevronRight, Tv } from "lucide-react";
-import { chapters, genres } from "./collections";
+import { genres } from "./collections";
+import movies from "./imdb-250.json";
 import type { Film } from "./model";
 
 type Card = (film: Film, wide?: boolean) => ReactNode;
@@ -8,7 +9,7 @@ function Shelf({ list, card }: { list: string; card: Card }) {
   const weekly = list === "weekly";
   const collection = list === "lifetime";
   const title = collection
-    ? "50 shows to watch in your lifetime"
+    ? "IMDb Top 250 Movies"
     : weekly
       ? "Top 10 this week"
       : list;
@@ -38,21 +39,27 @@ function Shelf({ list, card }: { list: string; card: Card }) {
     const c = new AbortController();
     status("loading");
     async function load() {
-      const batches = collection ? chapters.map((c) => c.name) : [list];
-      const results: Film[] = [];
-      for (const name of batches) {
+      if (collection) {
+        update(
+          movies.map((movie) => ({
+            ...movie,
+            type: "Movie",
+            genres: [],
+            overview: "",
+          })),
+        );
+      } else {
         const response = await fetch(
-          "/api/shows?" + new URLSearchParams({ list: name }),
+          "/api/shows?" + new URLSearchParams({ list }),
           { signal: c.signal },
         );
         if (!response.ok) throw Error();
         const data: Film[] = await response.json();
         if (!data.length) throw Error();
         if (c.signal.aborted) return;
-        results.push(...data);
-        update([...results]);
-        status("ready");
+        update(data);
       }
+      status("ready");
     }
     load().catch(() => {
       if (!c.signal.aborted) status("error");
@@ -108,6 +115,7 @@ function Shelf({ list, card }: { list: string; card: Card }) {
                     </b>
                   )}
                   {card(f, !weekly)}
+                  {collection && <b className="chartRank">#{i + 1}</b>}
                 </div>
               ))}
         </div>
@@ -115,13 +123,29 @@ function Shelf({ list, card }: { list: string; card: Card }) {
     </section>
   );
 }
-export function Shows({ card, ranked }: { card: Card; ranked: Film[] }) {
+export function MovieChart({ card, ranked }: { card: Card; ranked: Film[] }) {
+  const ids = new Set(ranked.map((f) => f.id));
+  const count = movies.filter((f) => ids.has(f.id)).length;
+  return (
+    <section className="lifetime shows">
+      <small>
+        <a href="https://www.imdb.com/chart/top/">IMDb CHART ↗</a> · SEP 1, 2026
+      </small>
+      <p>
+        {count} of {movies.length} ranked
+      </p>
+      <progress
+        value={count}
+        max={movies.length}
+        aria-label="Collection progress"
+      />
+      <Shelf list="lifetime" card={card} />
+    </section>
+  );
+}
+export function Shows({ card }: { card: Card }) {
   const [genre, filter] = useState("");
 
-  const ids = new Set(ranked.map((f) => f.id));
-  const count = chapters
-    .flatMap((c) => c.ids)
-    .filter((id) => ids.has("tv-" + id)).length;
   const names = Object.keys(genres);
   const row = (list: string) => <Shelf key={list} list={list} card={card} />;
   return (
@@ -148,13 +172,6 @@ export function Shows({ card, ranked }: { card: Card; ranked: Film[] }) {
         <>
           {row("weekly")}
           {names.slice(0, 2).map(row)}
-          <section className="lifetime">
-            <small>REEL COLLECTION</small>
-
-            <p>{count} of 50 ranked</p>
-            <progress value={count} max={50} aria-label="Collection progress" />
-            {row("lifetime")}
-          </section>
           {names.slice(2).map(row)}
         </>
       )}

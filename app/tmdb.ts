@@ -46,10 +46,16 @@ export async function catalog(type: string, q = "") {
     .filter((x) => !x.adult && ["movie", "tv"].includes(x.media_type || ""))
     .map((x) => film(x));
 }
+export const featuredPaths = [
+  "movie/693134",
+  "tv/95396",
+  "movie/157336",
+  "movie/496243",
+];
 export async function features() {
   const items = await Promise.allSettled(
-    ["movie/693134", "tv/95396", "movie/157336", "movie/496243"].map(
-      async (path) => film(await get(path), path.split("/")[0]),
+    featuredPaths.map(async (path) =>
+      film(await get(path), path.split("/")[0]),
     ),
   );
   return items.flatMap((r) => (r.status === "fulfilled" ? [r.value] : []));
@@ -65,10 +71,6 @@ export async function showsByGenre(id: number) {
     .filter((x) => !x.adult && x.poster_path)
     .map((x) => film(x, "tv"));
 }
-export async function curated(ids: number[]) {
-  return Promise.all(ids.map(async (id) => film(await get("tv/" + id), "tv")));
-}
-
 export async function getTitle(id: string) {
   if (!/^(movie|tv)-[1-9]\d{0,11}$/.test(id)) return null;
   const data: Item = await get(id.replace("-", "/"));

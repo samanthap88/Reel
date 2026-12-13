@@ -20,7 +20,7 @@ import {
   UserRound,
 } from "lucide-react";
 import { type Film, type Entry, score, image } from "./model";
-import { Shows } from "./shows";
+import { Shows, MovieChart } from "./shows";
 import { Friends, ManageShares } from "./friends";
 import { UsersRound } from "lucide-react";
 import { db, useLibrary } from "./library";
@@ -56,7 +56,7 @@ function Modal({
 }
 function Poster({ f }: { f: Film }) {
   return f.poster ? (
-    <img className="poster" alt="" src={image(f.poster)} />
+    <img loading="lazy" className="poster" alt="" src={image(f.poster)} />
   ) : (
     <span className="poster">
       <Movie />
@@ -706,7 +706,8 @@ export default function Reel({
             )}
           </>
         )}
-        {browse && filter !== 1 && <Shows card={card} ranked={ranked} />}
+        {browse && filter !== 2 && <MovieChart card={card} ranked={ranked} />}
+        {browse && filter !== 1 && <Shows card={card} />}
         <footer>
           <button onClick={() => open("credits")}>Credits</button>
         </footer>

@@ -1,5 +1,6 @@
 import { redirect } from "next/navigation";
 import { catalog } from "../../tmdb";
+export const metadata = { robots: { index: false, follow: false } };
 export default async function Lookup({
   searchParams,
 }: {

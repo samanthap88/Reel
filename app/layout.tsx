@@ -1,8 +1,10 @@
 import "@fontsource-variable/manrope";
 import "./style.css";
+import { origin, indexable } from "./seo";
 export const metadata = {
-  title: "Reel — Movies & series",
-  description: "Discover what to watch and rank your favorites.",
+  metadataBase: origin,
+  title: "Reel",
+  robots: { index: indexable, follow: indexable },
 };
 export default function Layout({
   children,

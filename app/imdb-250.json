@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "movie-278",
+  "title": "The Shawshank Redemption",
+  "year": "1994",
+  "poster": "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+  "back": "/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
+  "rating": 8.736
+ },
+ {
+  "id": "movie-238",
+  "title": "The Godfather",
+  "year": "1972",
+  "poster": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+  "back": "/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+  "rating": 8.691
+ },
+ {
+  "id": "movie-155",
+  "title": "The Dark Knight",
+  "year": "2008",
+  "poster": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+  "back": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+  "rating": 8.542
+ },
+ {
+  "id": "movie-240",
+  "title": "The Godfather Part II",
+  "year": "1974",
+  "poster": "/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+  "back": "/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+  "rating": 8.574
+ },
+ {
+  "id": "movie-122",
+  "title": "The Lord of the Rings: The Return of the King",
+  "year": "2003",
+  "poster": "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+  "back": "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+  "rating": 8.51
+ },
+ {
+  "id": "movie-389",
+  "title": "12 Angry Men",
+  "year": "1957",
+  "poster": "/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg",
+  "back": "/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+  "rating": 8.581
+ },
+ {
+  "id": "movie-424",
+  "title": "Schindler's List",
+  "year": "1993",
+  "poster": "/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+  "back": "/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+  "rating": 8.571
+ },
+ {
+  "id": "movie-120",
+  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "year": "2001",
+  "poster": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+  "back": "/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+  "rating": 8.453
+ },
+ {
+  "id": "movie-680",
+  "title": "Pulp Fiction",
+  "year": "1994",
+  "poster": "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+  "back": "/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+  "rating": 8.48
+ },
+ {
+  "id": "movie-121",
+  "title": "The Lord of the Rings: The Two Towers",
+  "year": "2002",
+  "poster": "/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+  "back": "/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+  "rating": 8.435
+ },
+ {
+  "id": "movie-429",
+  "title": "The Good, the Bad and the Ugly",
+  "year": "1966",
+  "poster": "/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg",
+  "back": "/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+  "rating": 8.469
+ },
+ {
+  "id": "movie-13",
+  "title": "Forrest Gump",
+  "year": "1994",
+  "poster": "/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
+  "back": "/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+  "rating": 8.461
+ },
+ {
+  "id": "movie-550",
+  "title": "Fight Club",
+  "year": "1999",
+  "poster": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+  "back": "/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+  "rating": 8.438
+ },
+ {
+  "id": "movie-27205",
+  "title": "Inception",
+  "year": "2010",
+  "poster": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+  "back": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+  "rating": 8.373
+ },
+ {
+  "id": "movie-1891",
+  "title": "The Empire Strikes Back",
+  "year": "1980",
+  "poster": "/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg",
+  "back": "/k9pshruhCpJAdH9RaGJO6jaWQ4X.jpg",
+  "rating": 8.393
+ },
+ {
+  "id": "movie-603",
+  "title": "The Matrix",
+  "year": "1999",
+  "poster": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+  "back": "/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+  "rating": 8.267
+ },
+ {
+  "id": "movie-157336",
+  "title": "Interstellar",
+  "year": "2014",
+  "poster": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+  "back": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+  "rating": 8.495
+ },
+ {
+  "id": "movie-769",
+  "title": "GoodFellas",
+  "year": "1990",
+  "poster": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+  "back": "/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+  "rating": 8.5
+ },
+ {
+  "id": "movie-510",
+  "title": "One Flew Over the Cuckoo's Nest",
+  "year": "1975",
+  "poster": "/am75OoJrAkhtWQDrVYCSXUyHWd5.jpg",
+  "back": "/vMylmakO2K9cZexNUze8wa9muJp.jpg",
+  "rating": 8.402
+ },
+ {
+  "id": "movie-807",
+  "title": "Se7en",
+  "year": "1995",
+  "poster": "/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+  "back": "/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
+  "rating": 8.383
+ },
+ {
+  "id": "movie-1585",
+  "title": "It's a Wonderful Life",
+  "year": "1946",
+  "poster": "/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+  "back": "/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+  "rating": 8.28
+ },
+ {
+  "id": "movie-274",
+  "title": "The Silence of the Lambs",
+  "year": "1991",
+  "poster": "/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+  "back": "/mbOx1wxMLikzwWUO9TKAcFIy6op.jpg",
+  "rating": 8.346
+ },
+ {
+  "id": "movie-857",
+  "title": "Saving Private Ryan",
+  "year": "1998",
+  "poster": "/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
+  "back": "/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg",
+  "rating": 8.236
+ },
+ {
+  "id": "movie-346",
+  "title": "Seven Samurai",
+  "year": "1954",
+  "poster": "/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg",
+  "back": "/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+  "rating": 8.452
+ },
+ {
+  "id": "movie-497",
+  "title": "The Green Mile",
+  "year": "1999",
+  "poster": "/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
+  "back": "/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+  "rating": 8.504
+ },
+ {
+  "id": "movie-598",
+  "title": "City of God",
+  "year": "2002",
+  "poster": "/k7eYdWvhYQyRQoU2TB2A2Xu2TfD.jpg",
+  "back": "/uvitbjFU4JqvMwIkMWHp69bmUzG.jpg",
+  "rating": 8.423
+ },
+ {
+  "id": "movie-637",
+  "title": "Life Is Beautiful",
+  "year": "1997",
+  "poster": "/74hLDKjD5aGYOotO6esUVaeISa2.jpg",
+  "back": "/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
+  "rating": 8.433
+ },
+ {
+  "id": "movie-280",
+  "title": "Terminator 2: Judgment Day",
+  "year": "1991",
+  "poster": "/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+  "back": "/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+  "rating": 8.18
+ },
+ {
+  "id": "movie-105",
+  "title": "Back to the Future",
+  "year": "1985",
+  "poster": "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+  "back": "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+  "rating": 8.332
+ },
+ {
+  "id": "movie-11",
+  "title": "Star Wars",
+  "year": "1977",
+  "poster": "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+  "back": "/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+  "rating": 8.207
+ },
+ {
+  "id": "movie-414419",
+  "title": "Kill Bill: The Whole Bloody Affair",
+  "year": "2011",
+  "poster": "/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg",
+  "back": "/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg",
+  "rating": 8.113
+ },
+ {
+  "id": "movie-129",
+  "title": "Spirited Away",
+  "year": "2001",
+  "poster": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+  "back": "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+  "rating": 8.537
+ },
+ {
+  "id": "movie-98",
+  "title": "Gladiator",
+  "year": "2000",
+  "poster": "/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+  "back": "/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+  "rating": 8.235
+ },
+ {
+  "id": "movie-423",
+  "title": "The Pianist",
+  "year": "2002",
+  "poster": "/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg",
+  "back": "/c0fB9xk7D1aVb3Bg2rk2SVJcGn.jpg",
+  "rating": 8.368
+ },
+ {
+  "id": "movie-496243",
+  "title": "Parasite",
+  "year": "2019",
+  "poster": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+  "back": "/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+  "rating": 8.489
+ },
+ {
+  "id": "movie-12477",
+  "title": "Grave of the Fireflies",
+  "year": "1988",
+  "poster": "/k9tv1rXZbOhH7eiCk378x61kNQ1.jpg",
+  "back": "/aHaqZpOL7UyVu0nKqp3SMz0o2E1.jpg",
+  "rating": 8.451
+ },
+ {
+  "id": "movie-14537",
+  "title": "Harakiri",
+  "year": "1962",
+  "poster": "/5konZnIbcAxZjP616Cz5o9bKEfW.jpg",
+  "back": "/5UOJ8wYxblPNE9KIdzbGCUC7gti.jpg",
+  "rating": 8.476
+ },
+ {
+  "id": "movie-539",
+  "title": "Psycho",
+  "year": "1960",
+  "poster": "/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg",
+  "back": "/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
+  "rating": 8.403
+ },
+ {
+  "id": "movie-8587",
+  "title": "The Lion King",
+  "year": "1994",
+  "poster": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+  "back": "/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+  "rating": 8.25
+ },
+ {
+  "id": "movie-1422",
+  "title": "The Departed",
+  "year": "2006",
+  "poster": "/nT97ifVT2J1yMQmeq20Qblg61T.jpg",
+  "back": "/6WRrGYalXXveItfpnipYdayFkQB.jpg",
+  "rating": 8.16
+ },
+ {
+  "id": "movie-244786",
+  "title": "Whiplash",
+  "year": "2014",
+  "poster": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+  "back": "/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+  "rating": 8.4
+ },
+ {
+  "id": "movie-1124",
+  "title": "The Prestige",
+  "year": "2006",
+  "poster": "/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+  "back": "/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
+  "rating": 8.214
+ },
+ {
+  "id": "movie-73",
+  "title": "American History X",
+  "year": "1998",
+  "poster": "/x2drgoXYZ8484lqyDj7L1CEVR4T.jpg",
+  "back": "/6qHI1IYj7QlLSCwHRzkL62X175s.jpg",
+  "rating": 8.324
+ },
+ {
+  "id": "movie-569094",
+  "title": "Spider-Man: Across the Spider-Verse",
+  "year": "2023",
+  "poster": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+  "back": "/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+  "rating": 8.3
+ },
+ {
+  "id": "movie-101",
+  "title": "Léon: The Professional",
+  "year": "1994",
+  "poster": "/bxB2q91nKYp8JNzqE7t7TWBVupB.jpg",
+  "back": "/fj0hwDJEOOHllRim2BMt5L7tbjf.jpg",
+  "rating": 8.3
+ },
+ {
+  "id": "movie-11216",
+  "title": "Cinema Paradiso",
+  "year": "1988",
+  "poster": "/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg",
+  "back": "/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
+  "rating": 8.431
+ },
+ {
+  "id": "movie-289",
+  "title": "Casablanca",
+  "year": "1943",
+  "poster": "/lGCEKlJo2CnWydQj7aamY7s1S7Q.jpg",
+  "back": "/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
+  "rating": 8.144
+ },
+ {
+  "id": "movie-77338",
+  "title": "The Intouchables",
+  "year": "2011",
+  "poster": "/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
+  "back": "/q6OGlZ1KMEb14AC8KbPCxyNOal6.jpg",
+  "rating": 8.274
+ },
+ {
+  "id": "movie-629",
+  "title": "The Usual Suspects",
+  "year": "1995",
+  "poster": "/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg",
+  "back": "/hy0Hx9fMPk2fmw26Li60z1S2giU.jpg",
+  "rating": 8.162
+ },
+ {
+  "id": "movie-68718",
+  "title": "Django Unchained",
+  "year": "2012",
+  "poster": "/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg",
+  "back": "/2oZklIzUbvZXXzIFzv7Hi68d6xf.jpg",
+  "rating": 8.194
+ },
+ {
+  "id": "movie-348",
+  "title": "Alien",
+  "year": "1979",
+  "poster": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+  "back": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+  "rating": 8.177
+ },
+ {
+  "id": "movie-567",
+  "title": "Rear Window",
+  "year": "1954",
+  "poster": "/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
+  "back": "/5bN06p5OwRUEqcfrtNs5egV16yb.jpg",
+  "rating": 8.333
+ },
+ {
+  "id": "movie-3082",
+  "title": "Modern Times",
+  "year": "1936",
+  "poster": "/uEMekS25hwXrCJOZZ3NKMGcAFJo.jpg",
+  "back": "/kSlO1pHpwQfPQdgVPr7dJiJNtJ8.jpg",
+  "rating": 8.3
+ },
+ {
+  "id": "movie-335",
+  "title": "Once Upon a Time in the West",
+  "year": "1968",
+  "poster": "/qbYgqOczabWNn2XKwgMtVrntD6P.jpg",
+  "back": "/u5IhDThM1SClL4pkCUp8hOmsDQJ.jpg",
+  "rating": 8.258
+ },
+ {
+  "id": "movie-901",
+  "title": "City Lights",
+  "year": "1931",
+  "poster": "/bXNvzjULc9jrOVhGfjcc64uKZmZ.jpg",
+  "back": "/Ma7mQsldFCaQpsZbm8zolgLfmV.jpg",
+  "rating": 8.246
+ },
+ {
+  "id": "movie-10681",
+  "title": "WALL·E",
+  "year": "2008",
+  "poster": "/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+  "back": "/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+  "rating": 8.1
+ },
+ {
+  "id": "movie-28",
+  "title": "Apocalypse Now",
+  "year": "1979",
+  "poster": "/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg",
+  "back": "/49fzLedFVKgGgFChLMuulDJBY1c.jpg",
+  "rating": 8.254
+ },
+ {
+  "id": "movie-1368337",
+  "title": "The Odyssey",
+  "year": "2026",
+  "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+  "back": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+  "rating": 8.045
+ },
+ {
+  "id": "movie-77",
+  "title": "Memento",
+  "year": "2000",
+  "poster": "/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
+  "back": "/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
+  "rating": 8.176
+ },
+ {
+  "id": "movie-299536",
+  "title": "Avengers: Infinity War",
+  "year": "2018",
+  "poster": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+  "back": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+  "rating": 8.245
+ },
+ {
+  "id": "movie-693134",
+  "title": "Dune: Part Two",
+  "year": "2024",
+  "poster": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+  "back": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+  "rating": 8.146
+ },
+ {
+  "id": "movie-85",
+  "title": "Raiders of the Lost Ark",
+  "year": "1981",
+  "poster": "/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
+  "back": "/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+  "rating": 7.93
+ },
+ {
+  "id": "movie-324857",
+  "title": "Spider-Man: Into the Spider-Verse",
+  "year": "2018",
+  "poster": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+  "back": "/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+  "rating": 8.404
+ },
+ {
+  "id": "movie-582",
+  "title": "The Lives of Others",
+  "year": "2006",
+  "poster": "/cVUDMnskSc01rdbyH0tLATTJUdP.jpg",
+  "back": "/uyUdNIzl3FWBRxqeVK4ZQKdGGUS.jpg",
+  "rating": 8.04
+ },
+ {
+  "id": "movie-599",
+  "title": "Sunset Boulevard",
+  "year": "1950",
+  "poster": "/zt8aQ6ksqK6p1AopC5zVTDS9pKT.jpg",
+  "back": "/p47ihFj4A7EpBjmPHdTj4ipyq1S.jpg",
+  "rating": 8.27
+ },
+ {
+  "id": "movie-37257",
+  "title": "Witness for the Prosecution",
+  "year": "1957",
+  "poster": "/bCj4EfuehAlgBwVd3diyWyhuuau.jpg",
+  "back": "/evUB9YKE5IPPtQOchcEF6hS90BO.jpg",
+  "rating": 8.2
+ },
+ {
+  "id": "movie-975",
+  "title": "Paths of Glory",
+  "year": "1957",
+  "poster": "/hGg1UCQSHlXfv2HI9bDHT2OQBam.jpg",
+  "back": "/nbMY2UcNnaAr3jrrowzN0NaxQyr.jpg",
+  "rating": 8.255
+ },
+ {
+  "id": "movie-694",
+  "title": "The Shining",
+  "year": "1980",
+  "poster": "/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+  "back": "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+  "rating": 8.199
+ },
+ {
+  "id": "movie-16869",
+  "title": "Inglourious Basterds",
+  "year": "2009",
+  "poster": "/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg",
+  "back": "/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
+  "rating": 8.217
+ },
+ {
+  "id": "movie-914",
+  "title": "The Great Dictator",
+  "year": "1940",
+  "poster": "/nhMXB8GTdswYMCL9nepDZymJCOr.jpg",
+  "back": "/c8Pi8F1FzpNebtgXcSjC9nWCdSW.jpg",
+  "rating": 8.28
+ },
+ {
+  "id": "movie-679",
+  "title": "Aliens",
+  "year": "1986",
+  "poster": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+  "back": "/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+  "rating": 8
+ },
+ {
+  "id": "movie-1163258",
+  "title": "12th Fail",
+  "year": "2023",
+  "poster": "/eebUPRI4Z5e1Z7Hev4JZAwMIFkX.jpg",
+  "back": "/6RV2o8PBCEyw9ylOWViV1CtULIF.jpg",
+  "rating": 7.939
+ },
+ {
+  "id": "movie-12493",
+  "title": "High and Low",
+  "year": "1963",
+  "poster": "/tgNjemQPG96uIezpiUiXFcer5ga.jpg",
+  "back": "/i1NjlccZcuqbgDCS92RHdhEnx59.jpg",
+  "rating": 8.39
+ },
+ {
+  "id": "movie-299534",
+  "title": "Avengers: Endgame",
+  "year": "2019",
+  "poster": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+  "back": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+  "rating": 8.246
+ },
+ {
+  "id": "movie-489",
+  "title": "Good Will Hunting",
+  "year": "1997",
+  "poster": "/z2FnLKpFi1HPO7BEJxdkv6hpJSU.jpg",
+  "back": "/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+  "rating": 8.2
+ },
+ {
+  "id": "movie-354912",
+  "title": "Coco",
+  "year": "2017",
+  "poster": "/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+  "back": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+  "rating": 8.206
+ },
+ {
+  "id": "movie-862",
+  "title": "Toy Story",
+  "year": "1995",
+  "poster": "/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+  "back": "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+  "rating": 8
+ },
+ {
+  "id": "movie-49026",
+  "title": "The Dark Knight Rises",
+  "year": "2012",
+  "poster": "/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+  "back": "/c3OHQncTAnKFhdOTX7D3LTW6son.jpg",
+  "rating": 7.802
+ },
+ {
+  "id": "movie-279",
+  "title": "Amadeus",
+  "year": "1984",
+  "poster": "/gQRfiyfGvr1az0quaYyMram3Aqt.jpg",
+  "back": "/rnQyWw68dPHPRtvSWMtLSueXf05.jpg",
+  "rating": 8
+ },
+ {
+  "id": "movie-372058",
+  "title": "Your Name.",
+  "year": "2016",
+  "poster": "/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
+  "back": "/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",
+  "rating": 8.491
+ },
+ {
+  "id": "movie-20453",
+  "title": "3 Idiots",
+  "year": "2009",
+  "poster": "/66A9MqXOyVFCssoloscw79z8Tew.jpg",
+  "back": "/u7kuUaySqXBVAtqEl9vkTkAzHV9.jpg",
+  "rating": 8.005
+ },
+ {
+  "id": "movie-387",
+  "title": "Das Boot",
+  "year": "1981",
+  "poster": "/hNfAYNCMRthp9iruF5Q6S1z4bVA.jpg",
+  "back": "/zzzhbZnSPMOON9uGt0LsdUJWYoC.jpg",
+  "rating": 8.092
+ },
+ {
+  "id": "movie-197",
+  "title": "Braveheart",
+  "year": "1995",
+  "poster": "/or1gBugydmjToAEq7OZY0owwFk.jpg",
+  "back": "/8lBcqakI3F19NWkXdqE0M8W76b9.jpg",
+  "rating": 7.946
+ },
+ {
+  "id": "movie-128",
+  "title": "Princess Mononoke",
+  "year": "1997",
+  "poster": "/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
+  "back": "/gl0jzn4BupSbL2qMVeqrjKkF9Js.jpg",
+  "rating": 8.323
+ },
+ {
+  "id": "movie-670",
+  "title": "Oldboy",
+  "year": "2003",
+  "poster": "/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+  "back": "/rwf5SUTiEsmfkXAgy15R0UtJUtv.jpg",
+  "rating": 8.233
+ },
+ {
+  "id": "movie-935",
+  "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+  "year": "1964",
+  "poster": "/gHm96BRW4GoI339rF1vYoYTB6Qe.jpg",
+  "back": "/7i0L2ee4Iy0aXV6vR5u1ZmblOrx.jpg",
+  "rating": 8.118
+ },
+ {
+  "id": "movie-14",
+  "title": "American Beauty",
+  "year": "1999",
+  "poster": "/wby9315QzVKdW9BonAefg8jGTTb.jpg",
+  "back": "/kEA3iOrV1DpHQ3Z01Q28y2Qoc89.jpg",
+  "rating": 7.996
+ },
+ {
+  "id": "movie-517814",
+  "title": "Capernaum",
+  "year": "2018",
+  "poster": "/mFnfTVADj8yOxwzprYOmTPselk8.jpg",
+  "back": "/sEW8q9al73rtow257dXAusD9yS7.jpg",
+  "rating": 8.134
+ },
+ {
+  "id": "movie-872",
+  "title": "Singin' in the Rain",
+  "year": "1952",
+  "poster": "/jDNkVrNtVeTdctYdUUgEHNl7VnM.jpg",
+  "back": "/6qOyw4yfzbzTp5YsCX26C28Do0S.jpg",
+  "rating": 8.13
+ },
+ {
+  "id": "movie-311",
+  "title": "Once Upon a Time in America",
+  "year": "1984",
+  "poster": "/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg",
+  "back": "/wD9ljsq3TOnzpebPeupMKkuS5hJ.jpg",
+  "rating": 8.366
+ },
+ {
+  "id": "movie-475557",
+  "title": "Joker",
+  "year": "2019",
+  "poster": "/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+  "back": "/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+  "rating": 8.11
+ },
+ {
+  "id": "movie-10193",
+  "title": "Toy Story 3",
+  "year": "2010",
+  "poster": "/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
+  "back": "/wE5JGzujfvDPMIfFjJyrhXFjZLc.jpg",
+  "rating": 7.818
+ },
+ {
+  "id": "movie-1892",
+  "title": "Return of the Jedi",
+  "year": "1983",
+  "poster": "/jQYlydvHm3kUix1f8prMucrplhm.jpg",
+  "back": "/ziECpBRIyclmBNaFSWlvCfsKbMD.jpg",
+  "rating": 7.912
+ },
+ {
+  "id": "movie-25237",
+  "title": "Come and See",
+  "year": "1985",
+  "poster": "/qNbMsKVzigERgJUbwf8pKyZogpb.jpg",
+  "back": "/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
+  "rating": 8.193
+ },
+ {
+  "id": "movie-641",
+  "title": "Requiem for a Dream",
+  "year": "2000",
+  "poster": "/9BTwsLaMVHOGFlmsSlx5QYCaXb.jpg",
+  "back": "/7tZt3PA948fvSTFx0699YF44Tdt.jpg",
+  "rating": 8
+ },
+ {
+  "id": "movie-3782",
+  "title": "Ikiru",
+  "year": "1952",
+  "poster": "/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg",
+  "back": "/fS4xXq5lVwu1V95qB4murKZgPFo.jpg",
+  "rating": 8.308
+ },
+ {
+  "id": "movie-46738",
+  "title": "Incendies",
+  "year": "2010",
+  "poster": "/yH6DAQVgbyj72S66gN4WWVoTjuf.jpg",
+  "back": "/f3ATwil5vmUeTsogBaMEKbBYBth.jpg",
+  "rating": 8.104
+ },
+ {
+  "id": "movie-103663",
+  "title": "The Hunt",
+  "year": "2012",
+  "poster": "/jkixsXzRh28q3PCqFoWcf7unghT.jpg",
+  "back": "/7zN7m5jEyrNxFYm2EbQJAZwAG5i.jpg",
+  "rating": 8.105
+ },
+ {
+  "id": "movie-1333100",
+  "title": "Attack on Titan: THE LAST ATTACK",
+  "year": "2024",
+  "poster": "/wgwldDDlTDDMrluOMkpSA8lyKjv.jpg",
+  "back": "/yPJyXYfDrlD7bEjAtTAQ8nqmRIf.jpg",
+  "rating": 8.71
+ },
+ {
+  "id": "movie-38",
+  "title": "Eternal Sunshine of the Spotless Mind",
+  "year": "2004",
+  "poster": "/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
+  "back": "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+  "rating": 8.091
+ },
+ {
+  "id": "movie-284",
+  "title": "The Apartment",
+  "year": "1960",
+  "poster": "/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
+  "back": "/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
+  "rating": 8.188
+ },
+ {
+  "id": "movie-947",
+  "title": "Lawrence of Arabia",
+  "year": "1962",
+  "poster": "/AiAm0EtDvyGqNpVoieRw4u65vD1.jpg",
+  "back": "/eULrEMwgXnWmzdowUfegaw2YYgD.jpg",
+  "rating": 8.003
+ },
+ {
+  "id": "movie-949",
+  "title": "Heat",
+  "year": "1995",
+  "poster": "/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+  "back": "/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+  "rating": 8
+ },
+ {
+  "id": "movie-111",
+  "title": "Scarface",
+  "year": "1983",
+  "poster": "/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg",
+  "back": "/cCvp5Sni75agCtyJkNOMapORUQV.jpg",
+  "rating": 8.154
+ },
+ {
+  "id": "movie-500",
+  "title": "Reservoir Dogs",
+  "year": "1992",
+  "poster": "/xi8Iu6qyTfyZVDVy60raIOYJJmk.jpg",
+  "back": "/jwt159hXWA9Q5xpBo8hWb3zwLi7.jpg",
+  "rating": 8.107
+ },
+ {
+  "id": "movie-62",
+  "title": "2001: A Space Odyssey",
+  "year": "1968",
+  "poster": "/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+  "back": "/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+  "rating": 8.042
+ },
+ {
+  "id": "movie-14160",
+  "title": "Up",
+  "year": "2009",
+  "poster": "/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+  "back": "/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+  "rating": 8
+ },
+ {
+  "id": "movie-996",
+  "title": "Double Indemnity",
+  "year": "1944",
+  "poster": "/rVNYZZgfhwqVMMWlBmxOfWqnwCj.jpg",
+  "back": "/byQdu1nzQLI9t1VeoP1xuQfru3L.jpg",
+  "rating": 8.097
+ },
+ {
+  "id": "movie-7508",
+  "title": "Like Stars on Earth",
+  "year": "2007",
+  "poster": "/puHRt6Raovm5ujGCdwLWvRv4NHU.jpg",
+  "back": "/bPwdy3zaNnMdZ22u0WCcYu0xxgt.jpg",
+  "rating": 8.001
+ },
+ {
+  "id": "movie-213",
+  "title": "North by Northwest",
+  "year": "1959",
+  "poster": "/kNOFPQrel9YFCVzI0DF8FnCEpCw.jpg",
+  "back": "/OR8oloCZ3klJtB7Y0i8pSqWw5a.jpg",
+  "rating": 7.965
+ },
+ {
+  "id": "movie-600",
+  "title": "Full Metal Jacket",
+  "year": "1987",
+  "poster": "/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg",
+  "back": "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+  "rating": 8.119
+ },
+ {
+  "id": "movie-1317149",
+  "title": "I Swear",
+  "year": "2025",
+  "poster": "/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg",
+  "back": "/4mKczHAW4XPDXGk7V5k7Ui3dgUk.jpg",
+  "rating": 8.286
+ },
+ {
+  "id": "movie-60243",
+  "title": "A Separation",
+  "year": "2011",
+  "poster": "/xQadpnoLokxzN3hRpCPbBGpxsiz.jpg",
+  "back": "/vSQ2FK4LzevXeHeXvEHb7t4I0SW.jpg",
+  "rating": 7.912
+ },
+ {
+  "id": "movie-832",
+  "title": "M",
+  "year": "1931",
+  "poster": "/bTdZk3q2DWpBRnLiaaItKFWOVhI.jpg",
+  "back": "/5Pk1rGAtyblh9Xaq72T7ARCQSDQ.jpg",
+  "rating": 8.1
+ },
+ {
+  "id": "movie-562",
+  "title": "Die Hard",
+  "year": "1988",
+  "poster": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+  "back": "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+  "rating": 7.8
+ },
+ {
+  "id": "movie-194",
+  "title": "Amélie",
+  "year": "2001",
+  "poster": "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
+  "back": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+  "rating": 7.9
+ },
+ {
+  "id": "movie-426",
+  "title": "Vertigo",
+  "year": "1958",
+  "poster": "/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
+  "back": "/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+  "rating": 8.13
+ },
+ {
+  "id": "movie-15",
+  "title": "Citizen Kane",
+  "year": "1941",
+  "poster": "/sav0jxhqiH0bPr2vZFU0Kjt2nZL.jpg",
+  "back": "/ruF3Lmd4A8MHbnEBE6lxPMbsHGL.jpg",
+  "rating": 7.962
+ },
+ {
+  "id": "movie-595",
+  "title": "To Kill a Mockingbird",
+  "year": "1962",
+  "poster": "/gZycFUMLx2110dzK3nBNai7gfpM.jpg",
+  "back": "/wYRpVySPCC7wA28p54yAaoMT478.jpg",
+  "rating": 7.982
+ },
+ {
+  "id": "movie-89",
+  "title": "Indiana Jones and the Last Crusade",
+  "year": "1989",
+  "poster": "/sizg1AU8f8JDZX4QIgE4pjUMBvx.jpg",
+  "back": "/7KGdTzKux4fp5sW7hUM33NWqBU1.jpg",
+  "rating": 7.9
+ },
+ {
+  "id": "movie-9277",
+  "title": "The Sting",
+  "year": "1973",
+  "poster": "/ckmYng37zey8INYf6d10cVgIG93.jpg",
+  "back": "/1r9lH3DaSWKGyvZaoo6BF5STOk5.jpg",
+  "rating": 8.015
+ },
+ {
+  "id": "movie-185",
+  "title": "A Clockwork Orange",
+  "year": "1971",
+  "poster": "/4sHeTAp65WrSSuc05nRBKddhBxO.jpg",
+  "back": "/3hwKS7e21hzEnXZaOs2FE6e97bc.jpg",
+  "rating": 8.2
+ },
+ {
+  "id": "movie-19",
+  "title": "Metropolis",
+  "year": "1927",
+  "poster": "/kr9wXRN23zLuWJIelahas1mtnYj.jpg",
+  "back": "/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
+  "rating": 8.084
+ },
+ {
+  "id": "movie-530915",
+  "title": "1917",
+  "year": "2019",
+  "poster": "/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
+  "back": "/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
+  "rating": 7.985
+ },
+ {
+  "id": "movie-106646",
+  "title": "The Wolf of Wall Street",
+  "year": "2013",
+  "poster": "/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg",
+  "back": "/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
+  "rating": 8.026
+ },
+ {
+  "id": "movie-107",
+  "title": "Snatch",
+  "year": "2000",
+  "poster": "/kIBMvdZ3qLUycHLbT6IFs7UtaCq.jpg",
+  "back": "/32V4uHVRU2fbDsQl1dsYsZm3uba.jpg",
+  "rating": 7.831
+ },
+ {
+  "id": "movie-37165",
+  "title": "The Truman Show",
+  "year": "1998",
+  "poster": "/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+  "back": "/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+  "rating": 8.164
+ },
+ {
+  "id": "movie-16672",
+  "title": "Woman in the Dunes",
+  "year": "1964",
+  "poster": "/rE6vtXBDXy3cjyFmxfsDese0Eo4.jpg",
+  "back": "/dxfFh9pTKDaYH2B6PwcR6ohCM1L.jpg",
+  "rating": 8.221
+ },
+ {
+  "id": "movie-613",
+  "title": "Downfall",
+  "year": "2004",
+  "poster": "/cP1ElGjBhbZAAqmueXjHDKlSwiP.jpg",
+  "back": "/xgAEfHByamMdRCA31oERQrsiutF.jpg",
+  "rating": 7.871
+ },
+ {
+  "id": "movie-11324",
+  "title": "Shutter Island",
+  "year": "2010",
+  "poster": "/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg",
+  "back": "/rbZvGN1A1QyZuoKzhCw8QPmf2q0.jpg",
+  "rating": 8.194
+ },
+ {
+  "id": "movie-2118",
+  "title": "L.A. Confidential",
+  "year": "1997",
+  "poster": "/7jqrauDn3HabyvKfeKTBjzKNeom.jpg",
+  "back": "/hUn13Hom8OWMYpR1ay0diwswwdP.jpg",
+  "rating": 7.814
+ },
+ {
+  "id": "movie-360814",
+  "title": "Dangal",
+  "year": "2016",
+  "poster": "/cJRPOLEexI7qp2DKtFfCh7YaaUG.jpg",
+  "back": "/l0fNAHLOFReQJsxCOmGWvJDnimn.jpg",
+  "rating": 7.868
+ },
+ {
+  "id": "movie-490132",
+  "title": "Green Book",
+  "year": "2018",
+  "poster": "/7BsvSuDQuoqhWmU2fL7W2GOcZHU.jpg",
+  "back": "/5En0fmDagt3Pk8d7P3uTwfeQceg.jpg",
+  "rating": 8.223
+ },
+ {
+  "id": "movie-5156",
+  "title": "Bicycle Thieves",
+  "year": "1948",
+  "poster": "/fGvWNHxCaYX4UgnByZXytPjZRzP.jpg",
+  "back": "/kTUUiKGKrdRhJsCcYT3Ivtfuuzh.jpg",
+  "rating": 8.162
+ },
+ {
+  "id": "movie-821",
+  "title": "Judgment at Nuremberg",
+  "year": "1961",
+  "poster": "/b6vYatvui1EXeFYfpDX4rcbueuP.jpg",
+  "back": "/tcyL1OCnkkxotZhRaErfgOT83si.jpg",
+  "rating": 8
+ },
+ {
+  "id": "movie-329",
+  "title": "Jurassic Park",
+  "year": "1993",
+  "poster": "/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg",
+  "back": "/yDouuYvRwt1Z8oAyi2ZplngPDrZ.jpg",
+  "rating": 7.978
+ },
+ {
+  "id": "movie-272",
+  "title": "Batman Begins",
+  "year": "2005",
+  "poster": "/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+  "back": "/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
+  "rating": 7.7
+ },
+ {
+  "id": "movie-872585",
+  "title": "Oppenheimer",
+  "year": "2023",
+  "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+  "back": "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+  "rating": 8.022
+ },
+ {
+  "id": "movie-938",
+  "title": "For a Few Dollars More",
+  "year": "1965",
+  "poster": "/ooqASvA7qxlTVKL3KwOzBwy57Dh.jpg",
+  "back": "/hs6OPto38fF589ScpGhl7uSU4MI.jpg",
+  "rating": 8.026
+ },
+ {
+  "id": "movie-556574",
+  "title": "Hamilton",
+  "year": "2025",
+  "poster": "/h1B7tW0t399VDjAcWJh8m87469b.jpg",
+  "back": "/uWVkEo9PWHu9algZsiLPi6sRU64.jpg",
+  "rating": 7.853
+ },
+ {
+  "id": "movie-7345",
+  "title": "There Will Be Blood",
+  "year": "2007",
+  "poster": "/fa0RDkAlCec0STeMNAhPaF89q6U.jpg",
+  "back": "/9UAKA6ceZi6TgQwTAAMt7DWwYPI.jpg",
+  "rating": 8.06
+ },
+ {
+  "id": "movie-239",
+  "title": "Some Like It Hot",
+  "year": "1959",
+  "poster": "/hVIKyTK13AvOGv7ICmJjK44DTzp.jpg",
+  "back": "/sv2VnbZmgy2rkrtkA2nz7rzH0VK.jpg",
+  "rating": 8.075
+ },
+ {
+  "id": "movie-103",
+  "title": "Taxi Driver",
+  "year": "1976",
+  "poster": "/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
+  "back": "/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+  "rating": 8.114
+ },
+ {
+  "id": "movie-600354",
+  "title": "The Father",
+  "year": "2020",
+  "poster": "/pr3bEQ517uMb5loLvjFQi8uLAsp.jpg",
+  "back": "/h3weAFgg06GqchI2xDfufBgSFTj.jpg",
+  "rating": 8.088
+ },
+ {
+  "id": "movie-10098",
+  "title": "The Kid",
+  "year": "1921",
+  "poster": "/drgMcyTsySQBnUPGaBThCHGdlWT.jpg",
+  "back": "/4H81TyAvjt7WOLXl7km34ZZQGl6.jpg",
+  "rating": 8.1
+ },
+ {
+  "id": "movie-705",
+  "title": "All About Eve",
+  "year": "1950",
+  "poster": "/blBzZaatPWVuWpXEnPscMA4Xp6m.jpg",
+  "back": "/zAL3LOswagN9onjN8DPcNFTqKuD.jpg",
+  "rating": 8.074
+ },
+ {
+  "id": "movie-745",
+  "title": "The Sixth Sense",
+  "year": "1999",
+  "poster": "/vOyfUXNFSnaTk7Vk5AjpsKTUWsu.jpg",
+  "back": "/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+  "rating": 7.958
+ },
+ {
+  "id": "movie-11645",
+  "title": "Ran",
+  "year": "1985",
+  "poster": "/dGgiXMWDcS5aJTBEFu7bmaQPNox.jpg",
+  "back": "/vxEfLEdPbUJW8ZD9ymGQ6ZJzuyf.jpg",
+  "rating": 8.037
+ },
+ {
+  "id": "movie-524",
+  "title": "Casino",
+  "year": "1995",
+  "poster": "/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
+  "back": "/iZGiMD0p1M2AOmzKknFo5bkuz94.jpg",
+  "rating": 8.002
+ },
+ {
+  "id": "movie-1091",
+  "title": "The Thing",
+  "year": "1982",
+  "poster": "/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+  "back": "/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
+  "rating": 8.078
+ },
+ {
+  "id": "movie-6977",
+  "title": "No Country for Old Men",
+  "year": "2007",
+  "poster": "/6d5XOczc226jECq0LIX0siKtgHR.jpg",
+  "back": "/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+  "rating": 7.951
+ },
+ {
+  "id": "movie-146233",
+  "title": "Prisoners",
+  "year": "2013",
+  "poster": "/uhviyknTT5cEQXbn6vWIqfM4vGm.jpg",
+  "back": "/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
+  "rating": 8.103
+ },
+ {
+  "id": "movie-361743",
+  "title": "Top Gun: Maverick",
+  "year": "2022",
+  "poster": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+  "back": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+  "rating": 8.153
+ },
+ {
+  "id": "movie-24",
+  "title": "Kill Bill: Vol. 1",
+  "year": "2003",
+  "poster": "/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+  "back": "/iffzIhuLAO38Po6sh1s6ZEVwlNL.jpg",
+  "rating": 8
+ },
+ {
+  "id": "movie-1417",
+  "title": "Pan's Labyrinth",
+  "year": "2006",
+  "poster": "/khBQ6nN5FLfg9XgPXIZDkABJjqo.jpg",
+  "back": "/6G6nqSW9S7EHA9HrYl0Z8uo2H7f.jpg",
+  "rating": 7.769
+ },
+ {
+  "id": "movie-33",
+  "title": "Unforgiven",
+  "year": "1992",
+  "poster": "/54roTwbX9fltg85zjsmrooXAs12.jpg",
+  "back": "/rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
+  "rating": 7.915
+ },
+ {
+  "id": "movie-453",
+  "title": "A Beautiful Mind",
+  "year": "2001",
+  "poster": "/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
+  "back": "/hCJFWTPghXCwwSpvPpAoIB8318Q.jpg",
+  "rating": 7.9
+ },
+ {
+  "id": "movie-687163",
+  "title": "Project Hail Mary",
+  "year": "2026",
+  "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+  "back": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+  "rating": 8.602
+ },
+ {
+  "id": "movie-4935",
+  "title": "Howl's Moving Castle",
+  "year": "2004",
+  "poster": "/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
+  "back": "/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
+  "rating": 8.389
+ },
+ {
+  "id": "movie-3090",
+  "title": "The Treasure of the Sierra Madre",
+  "year": "1948",
+  "poster": "/pWcst7zVbi8Z8W6GFrdNE7HHRxL.jpg",
+  "back": "/osytHgkv86CTFKxo46l9P7ACEjm.jpg",
+  "rating": 7.954
+ },
+ {
+  "id": "movie-1311031",
+  "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+  "year": "2025",
+  "poster": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+  "back": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+  "rating": 8.785
+ },
+ {
+  "id": "movie-12",
+  "title": "Finding Nemo",
+  "year": "2003",
+  "poster": "/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+  "back": "/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+  "rating": 7.8
+ },
+ {
+  "id": "movie-508965",
+  "title": "Klaus",
+  "year": "2019",
+  "poster": "/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
+  "back": "/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+  "rating": 8.209
+ },
+ {
+  "id": "movie-11878",
+  "title": "Yojimbo",
+  "year": "1961",
+  "poster": "/tN7kYPjRhDolpui9sc9Eq9n5b2O.jpg",
+  "back": "/5BBwSVytssbFuSPZE4DtJVhROjN.jpg",
+  "rating": 8.078
+ },
+ {
+  "id": "movie-1955",
+  "title": "The Elephant Man",
+  "year": "1980",
+  "poster": "/u0wpPYjuSt8DIe1Y3Vapnh8jcKE.jpg",
+  "back": "/6huSptAsqYg3wbsi1jbMognSgmp.jpg",
+  "rating": 8.055
+ },
+ {
+  "id": "movie-5925",
+  "title": "The Great Escape",
+  "year": "1963",
+  "poster": "/gBH4H8UMFxl139HaLz6lRuvsel8.jpg",
+  "back": "/zlg0d4pnq1xDOU4cQxqGG8bX5l0.jpg",
+  "rating": 7.9
+ },
+ {
+  "id": "movie-762",
+  "title": "Monty Python and the Holy Grail",
+  "year": "1975",
+  "poster": "/7nTkHjETdGMYK1phHwDbPsrzbYl.jpg",
+  "back": "/1KgXxv6tHXOnakqYvMPvFwYKWiw.jpg",
+  "rating": 7.798
+ },
+ {
+  "id": "movie-521",
+  "title": "Dial M for Murder",
+  "year": "1954",
+  "poster": "/2gDCAgl2iBQNuJuk6p2xtuS1ewg.jpg",
+  "back": "/mD6EAjfIr7CLdFlCIJjh7CJeWX3.jpg",
+  "rating": 8.004
+ },
+ {
+  "id": "movie-25376",
+  "title": "The Secret in Their Eyes",
+  "year": "2009",
+  "poster": "/dkeAwfZzwL3WvToydE3CXiY80E0.jpg",
+  "back": "/zaANf06OtqDJr5saqp5ymEkDPsi.jpg",
+  "rating": 7.966
+ },
+ {
+  "id": "movie-770",
+  "title": "Gone with the Wind",
+  "year": "1939",
+  "poster": "/lNz2Ow0wGCAvzckW7EOjE03KcYv.jpg",
+  "back": "/4FHcxMtVruMr7ltU2cItWssLjTP.jpg",
+  "rating": 7.9
+ },
+ {
+  "id": "movie-100",
+  "title": "Lock, Stock and Two Smoking Barrels",
+  "year": "1998",
+  "poster": "/6pJB2t3MbQUy9m5pFIBHXLqnqNd.jpg",
+  "back": "/qQz3DeR9PxrMBtVGMnH3EqvMlVU.jpg",
+  "rating": 8.089
+ },
+ {
+  "id": "movie-829",
+  "title": "Chinatown",
+  "year": "1974",
+  "poster": "/kZRSP3FmOcq0xnBulqpUQngJUXY.jpg",
+  "back": "/pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+  "rating": 7.909
+ },
+ {
+  "id": "movie-640",
+  "title": "Catch Me If You Can",
+  "year": "2002",
+  "poster": "/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg",
+  "back": "/eS3xZQ1C8lt6mm4K5lTmjbYn2HE.jpg",
+  "rating": 7.978
+ },
+ {
+  "id": "movie-752",
+  "title": "V for Vendetta",
+  "year": "2006",
+  "poster": "/1avD1JeaRiJX5M4ahPdZPypGoGN.jpg",
+  "back": "/sFEYsEfzTx7hhjetlNrme8B5OUo.jpg",
+  "rating": 7.899
+ },
+ {
+  "id": "movie-11659",
+  "title": "The Best of Youth",
+  "year": "2003",
+  "poster": "/ltmcFRvTeAgBgMLUGa15KzDSQqs.jpg",
+  "back": "/leF9AKe937UhQsfWGtXfG7tBRvU.jpg",
+  "rating": 8.028
+ },
+ {
+  "id": "movie-207",
+  "title": "Dead Poets Society",
+  "year": "1989",
+  "poster": "/erzbMlcNHOdx24AXOcn2ZKA7R1q.jpg",
+  "back": "/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+  "rating": 8.3
+ },
+ {
+  "id": "movie-150540",
+  "title": "Inside Out",
+  "year": "2015",
+  "poster": "/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+  "back": "/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+  "rating": 7.906
+ },
+ {
+  "id": "movie-627",
+  "title": "Trainspotting",
+  "year": "1996",
+  "poster": "/1jUC02qsqS2NxBMFarbIhcQtazV.jpg",
+  "back": "/Aw0z8bUhGljT0ots6udf1MTLEMi.jpg",
+  "rating": 7.958
+ },
+ {
+  "id": "movie-359940",
+  "title": "Three Billboards Outside Ebbing, Missouri",
+  "year": "2017",
+  "poster": "/bRYLt8fV82tdVoDppSFTZIcJiLN.jpg",
+  "back": "/oQHF0Y4gCw6VdPmapjsbZoxY2ht.jpg",
+  "rating": 8.048
+ },
+ {
+  "id": "movie-12445",
+  "title": "Harry Potter and the Deathly Hallows: Part 2",
+  "year": "2011",
+  "poster": "/c54HpQmuwXjHq2C9wmoACjxoom3.jpg",
+  "back": "/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
+  "rating": 8.08
+ },
+ {
+  "id": "movie-826",
+  "title": "The Bridge on the River Kwai",
+  "year": "1957",
+  "poster": "/7paXMt2e3Tr5dLmEZOGgFEn2Vo7.jpg",
+  "back": "/cGi9obHiooPoNR4JX72L9RooeOY.jpg",
+  "rating": 7.821
+ },
+ {
+  "id": "movie-548",
+  "title": "Rashomon",
+  "year": "1950",
+  "poster": "/ijWibsAU1iBcCD8tuIZfTmDzMVE.jpg",
+  "back": "/tDn1dA52bQH9B85vilHeU7C83W1.jpg",
+  "rating": 8.013
+ },
+ {
+  "id": "movie-3175",
+  "title": "Barry Lyndon",
+  "year": "1975",
+  "poster": "/gZFoY1aL5x7AlfCbLPp3ysAmHt6.jpg",
+  "back": "/okdg55jhsr9k1F2lxsZoQncrLZL.jpg",
+  "rating": 7.997
+ },
+ {
+  "id": "movie-1184918",
+  "title": "The Wild Robot",
+  "year": "2024",
+  "poster": "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+  "back": "/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+  "rating": 8.302
+ },
+ {
+  "id": "movie-665",
+  "title": "Ben-Hur",
+  "year": "1959",
+  "poster": "/m4WQ1dBIrEIHZNCoAjdpxwSKWyH.jpg",
+  "back": "/nk5gq5rNLBJiHvNGMRT6I9VRQX7.jpg",
+  "rating": 7.896
+ },
+ {
+  "id": "movie-59440",
+  "title": "Warrior",
+  "year": "2011",
+  "poster": "/zeGvf99lr63RcvFXa6Woyq3iPs1.jpg",
+  "back": "/zb7b40ieuRGiIc9ebIEapneaCsl.jpg",
+  "rating": 7.846
+ },
+ {
+  "id": "movie-324786",
+  "title": "Hacksaw Ridge",
+  "year": "2016",
+  "poster": "/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg",
+  "back": "/vDKRMZGFTKP9nQolzeSB1rB1w6p.jpg",
+  "rating": 8.191
+ },
+ {
+  "id": "movie-275",
+  "title": "Fargo",
+  "year": "1996",
+  "poster": "/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
+  "back": "/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+  "rating": 7.849
+ },
+ {
+  "id": "movie-76341",
+  "title": "Mad Max: Fury Road",
+  "year": "2015",
+  "poster": "/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+  "back": "/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+  "rating": 7.643
+ },
+ {
+  "id": "movie-2062",
+  "title": "Ratatouille",
+  "year": "2007",
+  "poster": "/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
+  "back": "/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+  "rating": 7.9
+ },
+ {
+  "id": "movie-70",
+  "title": "Million Dollar Baby",
+  "year": "2004",
+  "poster": "/jcfEqKdWF1zeyvECPqp3mkWLct2.jpg",
+  "back": "/oGMomeS7bE43eN8SGJUaKvQnmud.jpg",
+  "rating": 7.954
+ },
+ {
+  "id": "movie-21334",
+  "title": "Children of Heaven",
+  "year": "1997",
+  "poster": "/jWqh1CJWAEcxckMRrf6ARhIEh0R.jpg",
+  "back": "/9W250lyDDC3P9AgW5ZKGRj7R2Pv.jpg",
+  "rating": 7.884
+ },
+ {
+  "id": "movie-8392",
+  "title": "My Neighbor Totoro",
+  "year": "1988",
+  "poster": "/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
+  "back": "/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
+  "rating": 8.07
+ },
+ {
+  "id": "movie-13223",
+  "title": "Gran Torino",
+  "year": "2008",
+  "poster": "/zUybYvxWdAJy5hhYovsXtHSWI1l.jpg",
+  "back": "/sO2coXOiWWZL0sr6RsWTS3tu0J9.jpg",
+  "rating": 7.986
+ },
+ {
+  "id": "movie-1578",
+  "title": "Raging Bull",
+  "year": "1980",
+  "poster": "/1WV7WlTS8LI1L5NkCgjWT9GSW3O.jpg",
+  "back": "/tvNuhRlpRozDgsX1zR9gQ2aHv1X.jpg",
+  "rating": 7.887
+ },
+ {
+  "id": "movie-76203",
+  "title": "12 Years a Slave",
+  "year": "2013",
+  "poster": "/xdANQijuNrJaw1HA61rDccME4Tm.jpg",
+  "back": "/4Bb1kMIfrT2tYRZ9M6Jhqy6gkeF.jpg",
+  "rating": 7.927
+ },
+ {
+  "id": "movie-10191",
+  "title": "How to Train Your Dragon",
+  "year": "2010",
+  "poster": "/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg",
+  "back": "/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
+  "rating": 7.869
+ },
+ {
+  "id": "movie-11423",
+  "title": "Memories of Murder",
+  "year": "2003",
+  "poster": "/jcgUjx1QcupGzjntTVlnQ15lHqy.jpg",
+  "back": "/6Kn6qW3an3DkPl3MahWemTzrjCt.jpg",
+  "rating": 8.067
+ },
+ {
+  "id": "movie-120467",
+  "title": "The Grand Budapest Hotel",
+  "year": "2014",
+  "poster": "/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+  "back": "/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+  "rating": 8.026
+ },
+ {
+  "id": "movie-76",
+  "title": "Before Sunrise",
+  "year": "1995",
+  "poster": "/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg",
+  "back": "/qA2TyqPldTtoTVY3LKrNIG5g6bH.jpg",
+  "rating": 7.97
+ },
+ {
+  "id": "movie-585",
+  "title": "Monsters, Inc.",
+  "year": "2001",
+  "poster": "/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+  "back": "/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+  "rating": 7.861
+ },
+ {
+  "id": "movie-78",
+  "title": "Blade Runner",
+  "year": "1982",
+  "poster": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+  "back": "/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+  "rating": 7.935
+ },
+ {
+  "id": "movie-210577",
+  "title": "Gone Girl",
+  "year": "2014",
+  "poster": "/ts996lKsxvjkO2yiYG0ht4qAicO.jpg",
+  "back": "/iWak7wT0j6ycCc8lKr4NBz9c7n5.jpg",
+  "rating": 7.89
+ },
+ {
+  "id": "movie-359724",
+  "title": "Ford v Ferrari",
+  "year": "2019",
+  "poster": "/dR1Ju50iudrOh3YgfwkAU1g2HZe.jpg",
+  "back": "/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+  "rating": 8.009
+ },
+ {
+  "id": "movie-578",
+  "title": "Jaws",
+  "year": "1975",
+  "poster": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+  "back": "/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+  "rating": 7.7
+ },
+ {
+  "id": "movie-7984",
+  "title": "In the Name of the Father",
+  "year": "1993",
+  "poster": "/5HaQacOMOjA2wX1XnwnDd2VaXCf.jpg",
+  "back": "/gUIVD0rFWVB8Okk8wU8dQxjOYnZ.jpg",
+  "rating": 7.881
+ },
+ {
+  "id": "movie-634649",
+  "title": "Spider-Man: No Way Home",
+  "year": "2021",
+  "poster": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+  "back": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+  "rating": 7.942
+ },
+ {
+  "id": "movie-265195",
+  "title": "Wild Tales",
+  "year": "2014",
+  "poster": "/vmeCDuWJ6B2cqi9f3QFyIwRKqFV.jpg",
+  "back": "/dHnki2Dh6lbOtfksrh8H5lg08f5.jpg",
+  "rating": 7.87
+ },
+ {
+  "id": "movie-1218925",
+  "title": "Chainsaw Man - The Movie: Reze Arc",
+  "year": "2025",
+  "poster": "/jRCu8F0nypHTj9O2ofVZ42FcPER.jpg",
+  "back": "/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
+  "rating": 8.6
+ },
+ {
+  "id": "movie-962",
+  "title": "The Gold Rush",
+  "year": "1925",
+  "poster": "/eQRFo1qwRREYwj47Yoe1PisgOle.jpg",
+  "back": "/66h0ReXG6DVOKtdVCRwMduAia9P.jpg",
+  "rating": 7.962
+ },
+ {
+  "id": "movie-992",
+  "title": "Sherlock Jr.",
+  "year": "1924",
+  "poster": "/1G9r3rqtbFAQuyWKOZm4Y5J5s7Q.jpg",
+  "back": "/tSipsYTp565LkopntX1lZNLPYHP.jpg",
+  "rating": 8.1
+ },
+ {
+  "id": "movie-24238",
+  "title": "Mary and Max",
+  "year": "2009",
+  "poster": "/ebmsM382m9IClLUzKYY2U5biFwM.jpg",
+  "back": "/8UxYHvKBNFnoyfHjgjMwzj4zOuy.jpg",
+  "rating": 7.88
+ },
+ {
+  "id": "movie-378064",
+  "title": "A Silent Voice: The Movie",
+  "year": "2016",
+  "poster": "/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg",
+  "back": "/5lAMQMWpXMsirvtLLvW7cJgEPkU.jpg",
+  "rating": 8.397
+ },
+ {
+  "id": "movie-204",
+  "title": "The Wages of Fear",
+  "year": "1953",
+  "poster": "/sNOvIp4X0fmCMfgEs2ww5IyMgFm.jpg",
+  "back": "/pYj2esro7xK6uqt7Kjk3Jicjigr.jpg",
+  "rating": 7.995
+ },
+ {
+  "id": "movie-11778",
+  "title": "The Deer Hunter",
+  "year": "1978",
+  "poster": "/bbGtogDZOg09bm42KIpCXUXICkh.jpg",
+  "back": "/a5zBQfXmLk3qqRYF7AioWpiAxk2.jpg",
+  "rating": 7.954
+ },
+ {
+  "id": "movie-263115",
+  "title": "Logan",
+  "year": "2017",
+  "poster": "/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
+  "back": "/4DZxWNSAyksN6N3JkvpJ53Yq6zU.jpg",
+  "rating": 7.823
+ },
+ {
+  "id": "movie-1366",
+  "title": "Rocky",
+  "year": "1976",
+  "poster": "/raayaQ9WTUGolsYHPWc2bGonu58.jpg",
+  "back": "/bacOuUnRBoAO1NjMfsAGX2EKRrS.jpg",
+  "rating": 7.807
+ },
+ {
+  "id": "movie-22",
+  "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+  "year": "2003",
+  "poster": "/poHwCZeWzJCShH7tOjg8RIoyjcw.jpg",
+  "back": "/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+  "rating": 7.8
+ },
+ {
+  "id": "movie-961",
+  "title": "The General",
+  "year": "1926",
+  "poster": "/4NmV1Wei4LxT2lpjViCAScgCZLq.jpg",
+  "back": "/mzox4HbcV9W42MH2dB1QsdDVGo3.jpg",
+  "rating": 7.921
+ },
+ {
+  "id": "movie-3083",
+  "title": "Mr. Smith Goes to Washington",
+  "year": "1939",
+  "poster": "/70V8v7VBarYjEGkHBeLYICqtqLk.jpg",
+  "back": "/letCnM0ahMs6TgWgLfIaHT7KtSK.jpg",
+  "rating": 7.818
+ },
+ {
+  "id": "movie-18148",
+  "title": "Tokyo Story",
+  "year": "1953",
+  "poster": "/g2YbTYKpY7N2yDSk7BfXZ18I5QV.jpg",
+  "back": "/jLq0ol1f0ZKXni9R9GsPBcyPrNN.jpg",
+  "rating": 8.149
+ },
+ {
+  "id": "movie-406",
+  "title": "La Haine",
+  "year": "1995",
+  "poster": "/OHdz4GxlkcdLubyo7bSoIBkibu.jpg",
+  "back": "/viGCwLxupyoaLsa6hrnu1gYrB0B.jpg",
+  "rating": 8.094
+ },
+ {
+  "id": "movie-314365",
+  "title": "Spotlight",
+  "year": "2015",
+  "poster": "/8DPGG400FgaFWaqcv11n8mRd2NG.jpg",
+  "back": "/8FbbcmwmpGd7brfiC7f7lWFNGdi.jpg",
+  "rating": 7.811
+ },
+ {
+  "id": "movie-1118224",
+  "title": "Maharaja",
+  "year": "2024",
+  "poster": "/s0m4TM1XRAftQStgKpw024RvkJo.jpg",
+  "back": "/ot1UteJ1TL3xWuhkLRNzBULw4KJ.jpg",
+  "rating": 7.764
+ },
+ {
+  "id": "movie-855400",
+  "title": "Jai Bhim",
+  "year": "2021",
+  "poster": "/ehybiOtBUtrMkmtB39zQEtq1Jie.jpg",
+  "back": "/40lmQ5vzKJhj5k7i0hvZuglneyj.jpg",
+  "rating": 7.452
+ },
+ {
+  "id": "movie-15121",
+  "title": "The Sound of Music",
+  "year": "1965",
+  "poster": "/5qQTu2iGTiQ2UvyGp0beQAZ2rKx.jpg",
+  "back": "/ioQYjcRnU54ir5ltgyS7k53zw5x.jpg",
+  "rating": 7.732
+ },
+ {
+  "id": "movie-218",
+  "title": "The Terminator",
+  "year": "1984",
+  "poster": "/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+  "back": "/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+  "rating": 7.702
+ },
+ {
+  "id": "movie-614",
+  "title": "Wild Strawberries",
+  "year": "1957",
+  "poster": "/iyTD2QnySNMPUPE3IedZQipSWfz.jpg",
+  "back": "/BBVAUchYvkmPThVIqipgAfabfl.jpg",
+  "rating": 8.066
+ },
+ {
+  "id": "movie-654",
+  "title": "On the Waterfront",
+  "year": "1954",
+  "poster": "/d4S8LpbCyFJsh1tGgwGQSJdGzKm.jpg",
+  "back": "/j0qTehcyVVV1VEzrJ7YYtoFmWNw.jpg",
+  "rating": 7.847
+ },
+ {
+  "id": "movie-887",
+  "title": "The Best Years of Our Lives",
+  "year": "1946",
+  "poster": "/gd5EoAU4MM57sW3vlWxJ0NMM8cV.jpg",
+  "back": "/n0og4mDtl08x9RLTWXt8zUKpqXQ.jpg",
+  "rating": 7.747
+ },
+ {
+  "id": "movie-1092",
+  "title": "The Third Man",
+  "year": "1949",
+  "poster": "/vqnFHTx1phgTAsLfxZoejSbMVHA.jpg",
+  "back": "/rLLhOCgAjuvlKmjUqVb7P1UAbUI.jpg",
+  "rating": 7.892
+ },
+ {
+  "id": "movie-115",
+  "title": "The Big Lebowski",
+  "year": "1998",
+  "poster": "/3bv6WAp6BSxxYvB5ozKFUYuRA8C.jpg",
+  "back": "/lpTXHNKCozJgfUQZZJ1Xn3LKpIS.jpg",
+  "rating": 7.858
+ },
+ {
+  "id": "movie-9806",
+  "title": "The Incredibles",
+  "year": "2004",
+  "poster": "/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+  "back": "/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+  "rating": 7.73
+ },
+ {
+  "id": "movie-80",
+  "title": "Before Sunset",
+  "year": "2004",
+  "poster": "/gycdE1ARByGQcK4fYR2mgpU6OO.jpg",
+  "back": "/tcZi0LQc5iu2u6i5aOWyj9NBBvl.jpg",
+  "rating": 7.817
+ },
+ {
+  "id": "movie-28178",
+  "title": "Hachi: A Dog's Tale",
+  "year": "2009",
+  "poster": "/lsy3aEsEfYIHdLRk4dontZ4s85h.jpg",
+  "back": "/gOeSj4YzwxZb6FgcYPRK2hEzTdt.jpg",
+  "rating": 8.008
+ },
+ {
+  "id": "movie-31534",
+  "title": "The Chaos Class Failed the Class",
+  "year": "1976",
+  "poster": "/zMfsVXGxJy2xh0FwUWcZ1XXDZus.jpg",
+  "back": "/9sVMciEvGTc6wOTD0hi5regoyxZ.jpg",
+  "rating": 7.593
+ },
+ {
+  "id": "movie-264644",
+  "title": "Room",
+  "year": "2015",
+  "poster": "/2hHDMeYyZjbGWn0BeNH1cTMxuM7.jpg",
+  "back": "/cGV6R2vzT4TYIabf3JgmrOISQ0y.jpg",
+  "rating": 7.982
+ },
+ {
+  "id": "movie-9552",
+  "title": "The Exorcist",
+  "year": "1973",
+  "poster": "/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
+  "back": "/xcjJ5khg2yzOa282mza39Lbrm7j.jpg",
+  "rating": 7.75
+ },
+ {
+  "id": "movie-205",
+  "title": "Hotel Rwanda",
+  "year": "2004",
+  "poster": "/p3pHw85UMZPegfMZBA6dZ06yarm.jpg",
+  "back": "/jkvvXaN7FPVKGlk8oj9PL0FHNtj.jpg",
+  "rating": 7.717
+ },
+ {
+  "id": "movie-490",
+  "title": "The Seventh Seal",
+  "year": "1957",
+  "poster": "/wcZ21zrOsy0b52AfAF50XpTiv75.jpg",
+  "back": "/6s2BqtDvp1BMiP70zCDU5OW6hMy.jpg",
+  "rating": 8.129
+ },
+ {
+  "id": "movie-792",
+  "title": "Platoon",
+  "year": "1986",
+  "poster": "/m3mmFkPQKvPZq5exmh0bDuXlD9T.jpg",
+  "back": "/5hRvPi8z7XaGQJi1OZ3QKyJiAaA.jpg",
+  "rating": 7.746
+ },
+ {
+  "id": "movie-10386",
+  "title": "The Iron Giant",
+  "year": "1999",
+  "poster": "/k1Cv5CHJvqGWK1xJDUJz8DojFEy.jpg",
+  "back": "/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
+  "rating": 7.966
+ },
+ {
+  "id": "movie-96721",
+  "title": "Rush",
+  "year": "2013",
+  "poster": "/yqR7mzBKCv1ih6F2cXa0I8vFh3v.jpg",
+  "back": "/caKZWDGmv5iW2U99skHs75MmOmU.jpg",
+  "rating": 7.751
+ },
+ {
+  "id": "movie-235",
+  "title": "Stand by Me",
+  "year": "1986",
+  "poster": "/vz0w9BSehcqjDcJOjRaCk7fgJe7.jpg",
+  "back": "/yjGllQUm28R4X9xD9T5xMszirgw.jpg",
+  "rating": 7.833
+ },
+ {
+  "id": "movie-630",
+  "title": "The Wizard of Oz",
+  "year": "1939",
+  "poster": "/uCC3j4pV9eOZwzDUWp2ilbcTf1f.jpg",
+  "back": "/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+  "rating": 7.577
+ },
+ {
+  "id": "movie-17295",
+  "title": "The Battle of Algiers",
+  "year": "1966",
+  "poster": "/2p3AFtOHFvP6OeVMqlnL1zLKOqL.jpg",
+  "back": "/ze7GsNSv418o7pzqc9fb00LWWDk.jpg",
+  "rating": 7.91
+ },
+ {
+  "id": "movie-13393",
+  "title": "My Father and My Son",
+  "year": "2005",
+  "poster": "/ephCcqJYZFUnkQC7Oudah2qUL6O.jpg",
+  "back": "/ci8NMpK3HvuySQRGPMAPyBSlL7f.jpg",
+  "rating": 7.357
+ },
+ {
+  "id": "movie-780",
+  "title": "The Passion of Joan of Arc",
+  "year": "1928",
+  "poster": "/8OYGtQlO8k9PcOm49apV62eVJQo.jpg",
+  "back": "/uyYwhxRnXGuGWoCxiAdINlRExud.jpg",
+  "rating": 7.971
+ },
+ {
+  "id": "movie-441717",
+  "title": "96",
+  "year": "2018",
+  "poster": "/nrVloCa2hCFOztRF1DZU2jnWIiQ.jpg",
+  "back": "/qzu94AvnZ1az30sTUuibx2bXpfs.jpg",
+  "rating": 7.7
+ },
+ {
+  "id": "movie-12761",
+  "title": "Autumn Sonata",
+  "year": "1978",
+  "poster": "/6beNbtCXv3GkzHkxkGYf38ib7v8.jpg",
+  "back": "/ozNapY9iczRr6FYKRbLLM00szCW.jpg",
+  "rating": 7.962
+ }
+]
