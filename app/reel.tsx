@@ -426,7 +426,15 @@ export default function Reel({
     [slide, show] = useState(0),
     [filter, choose] = useState(0);
   useEffect(() => {
-    if (new URLSearchParams(window.location.search).has("friends")) go(3);
+    const url = new URL(window.location.href);
+    if (!url.searchParams.has("friends")) return;
+    // Returning from a profile is a one-time navigation, not a saved tab.
+    const navigation = window.performance.getEntriesByType?.(
+      "navigation",
+    )[0] as PerformanceNavigationTiming | undefined;
+    url.searchParams.delete("friends");
+    window.history.replaceState(window.history.state, "", url);
+    if (navigation?.type !== "reload") go(3);
   }, []);
   const [query, search] = useState(""),
     [rows, update] = useState(initial),

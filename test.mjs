@@ -38,6 +38,18 @@ globalThis.fetch = async (url) => {
   ]);
 };
 const mount = () => render(createElement(Reel, { initial, picks: initial }));
+window.history.replaceState(null, "", "/?friends=1");
+mount();
+screen.getByText("Sign in to Friends");
+assert.equal(window.location.search, "");
+cleanup();
+window.history.replaceState(null, "", "/?friends=1");
+window.performance.getEntriesByType = () => [{ type: "reload" }];
+mount();
+screen.getByText("Trending now");
+assert.equal(window.location.search, "");
+cleanup();
+delete window.performance.getEntriesByType;
 mount();
 const click = (name) => fireEvent.click(screen.getByRole("button", { name }));
 
