@@ -100,13 +100,35 @@ assert.equal(dismissed, 1);
 click("Watchlist · Gamma");
 click("Saved · Gamma");
 click("Rank · Gamma");
+fireEvent.change(screen.getByLabelText("Review"), {
+  target: { value: "Original note" },
+});
 click("It was OK");
 await screen.findByText("Your score");
 assert.equal(screen.queryByRole("button", { name: "Rank · Gamma" }), null);
 fireEvent.click(screen.getByRole("img", { name: "Watched · Gamma" }));
 assert.equal(document.querySelector("dialog"), null);
+const beforeEdit = localStorage.getItem("reel.guest.v1");
+click("Re-rank");
+assert.equal(screen.getByLabelText("Review").value, "Original note");
+click("Liked it");
+screen.getByText("Which did you prefer?");
+click("Close");
+assert.equal(localStorage.getItem("reel.guest.v1"), beforeEdit);
+click("Re-rank");
+click("Liked it");
+for (let i = 0; i < 3 && screen.queryByText("Which did you prefer?"); i++) {
+  click("Gamma (2024)");
+  await new Promise((resolve) => setTimeout(resolve, 5));
+  if (JSON.parse(localStorage.getItem("reel.guest.v1"))[0].title === "Gamma")
+    break;
+}
+const edited = JSON.parse(localStorage.getItem("reel.guest.v1"));
+assert.equal(edited[0].title, "Gamma");
+assert.equal(edited[0].note, "Original note");
+assert.equal(edited.filter((x) => x.title === "Gamma").length, 1);
 cleanup();
-console.log("Title page actions passed");
+console.log("Title page actions, re-ranking and cancellation passed");
 const posts = [];
 db.auth.onAuthStateChange = (cb) => {
   cb("SIGNED_IN", { user: { id: "test", email: "test@example.com" } });
@@ -280,9 +302,35 @@ db.from = (table) => ({
     };
   },
 });
-db.rpc = async () => ({
-  data: [{ title_id: "tv-2" }, { title_id: "movie-1" }],
-});
+db.rpc = (name, args) =>
+  name === "reel_friend_watchlist"
+    ? {
+        order() {
+          return this;
+        },
+        range() {
+          assert.equal(args.friend_id, "friend");
+          return {
+            data: [
+              {
+                title_id: "tv-55",
+                title: "Signal",
+                kind: "Series",
+                year: "2016",
+              },
+              {
+                title_id: "movie-56",
+                title: "Arrival",
+                kind: "Movie",
+                year: "2016",
+              },
+            ],
+          };
+        },
+      }
+    : Promise.resolve({
+        data: [{ title_id: "tv-2" }, { title_id: "movie-1" }],
+      });
 render(createElement(Profile, { handle: "friend" }));
 await screen.findByText("Beta");
 assert.equal(
@@ -297,6 +345,16 @@ fireEvent.change(screen.getByLabelText("Search rankings"), {
   target: { value: "zzz" },
 });
 screen.getByText("No matching titles.");
+click(/Want to Watch/);
+assert.equal(
+  screen.getByRole("link", { name: /Signal/ }).getAttribute("href"),
+  "/title/tv-55",
+);
+click("Movies");
+assert.equal(screen.queryByText("Signal"), null);
+screen.getByText("Arrival");
+click(/Rankings/);
+screen.getByText("Beta");
 cleanup();
 accepted = false;
 render(createElement(Profile, { handle: "friend" }));

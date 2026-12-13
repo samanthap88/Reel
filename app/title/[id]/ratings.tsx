@@ -25,6 +25,7 @@ export function friendScores(rows: Vote[]) {
   };
 }
 export default function Ratings({ film }: { film: Film }) {
+  const [unavailable, setUnavailable] = useState(false);
   const [community, setCommunity] = useState<Stats | null>(null);
   const [friends, setFriends] = useState<ReturnType<
     typeof friendScores
@@ -43,7 +44,9 @@ export default function Ratings({ film }: { film: Film }) {
       const { data, error } = await db
         .rpc("reel_community_score", { target: film.id })
         .single();
-      if (active && !error) setCommunity(data as Stats);
+      if (!active) return;
+      setUnavailable(Boolean(error));
+      if (!error) setCommunity(data as Stats);
       // Row-level security limits individual scores to accepted friends.
       let request = db
         .from("reel_posts")
@@ -64,7 +67,7 @@ export default function Ratings({ film }: { film: Film }) {
       setFriends(friendScores(result.data as unknown as Vote[]));
       say(
         error
-          ? "Community scores unavailable. Check the title-ratings.sql setup."
+          ? "The community average couldn’t load. Friends’ scores are shown separately."
           : "",
       );
     }
@@ -96,7 +99,13 @@ export default function Ratings({ film }: { film: Film }) {
             <h3>
               <Icon /> {name}
             </h3>
-            <b>{avg == null ? "—" : Number(avg).toFixed(1)}</b> / 10
+            {name === "Community" && unavailable ? (
+              <p>Unavailable</p>
+            ) : (
+              <>
+                <b>{avg == null ? "—" : Number(avg).toFixed(1)}</b> / 10
+              </>
+            )}
             <div>
               {n == null ? "" : n + " " + (n === 1 ? "ranking" : "rankings")}
             </div>
@@ -124,8 +133,8 @@ export default function Ratings({ film }: { film: Film }) {
         </section>
       ))}
       <p>
-        Each average counts the latest shared score per person. Friends excludes
-        your own ranking.
+        Community includes everyone’s latest shared score, including yours and
+        your friends’. Friends only counts your friends’ scores.
       </p>
     </>
   );

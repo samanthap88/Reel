@@ -133,6 +133,7 @@ export function useTitleActions() {
     [mode, open] = useState(""),
     [note, write] = useState(""),
     [toast, tell] = useState("");
+  const [ratingVersion, refreshRating] = useState(0);
   const [share, setShare] = useState(true);
   const [match, compare] = useState({ tier: 0, a: 0, b: 0 });
   const ranked = entries.filter((e) => e.tier >= 0),
@@ -149,12 +150,13 @@ export function useTitleActions() {
     open("");
     select(null);
   }, [account?.id]);
-  function start(f: Film, m: "rank") {
-    if (ranked.some((x) => x.id === f.id)) return;
-    setShare(true);
+  const editing = ranked.some((x) => x.id === selected?.id);
+  function start(f: Film, m: "rank" | "rerank") {
+    if (ranked.some((x) => x.id === f.id) !== (m === "rerank")) return;
+    setShare(m === "rank");
     select(f);
     write(entries.find((x) => x.id === f.id)?.note || "");
-    open(m);
+    open("rank");
   }
   function close() {
     open("");
@@ -237,6 +239,7 @@ export function useTitleActions() {
           }
         : undefined;
     if (await save([...next, ...later.filter((x) => x.id !== item.id)], post)) {
+      refreshRating((v) => v + 1);
       close();
       tell(item.title + " ranked #" + (a + 1) + " · " + rating + "/10");
     }
@@ -310,7 +313,7 @@ export function useTitleActions() {
             ))}
           {mode === "rank" && selected && (
             <>
-              <small>RANK A TITLE</small>
+              <small>{editing ? "RE-RANK" : "RANK A TITLE"}</small>
               <h2>How was {selected.title}?</h2>
               <textarea
                 placeholder="Add a review (optional)"
@@ -329,9 +332,15 @@ export function useTitleActions() {
                   <span>
                     Share in Friends
                     <em>
-                      With a Friends profile, your current and future friends
-                      see this score and any review you add. Your score also
-                      counts toward the community average.
+                      {editing ? (
+                        "Sharing adds a new post. Earlier posts stay visible until you delete them under Account → Manage sharing."
+                      ) : (
+                        <>
+                          With a Friends profile, your current and future
+                          friends see this score and any review you add. Your
+                          score also counts toward the community average.
+                        </>
+                      )}
                     </em>
                   </span>
                 </label>
@@ -378,6 +387,8 @@ export function useTitleActions() {
     </>
   );
   return {
+    ratingVersion,
+    rerank: (f: Film) => start(f, "rerank"),
     dialogs,
     controls,
     account,

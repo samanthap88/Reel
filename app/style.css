@@ -1196,3 +1196,38 @@ html:has(.detailOverlay[open]) {
     font-size: 26px;
   }
 }
+.friendPage{max-width:1000px}
+.profileHead{min-height:212px;overflow:hidden;padding:38px;background:radial-gradient(ellipse at 90% 130%,#794047,transparent 65%),linear-gradient(115deg,#29202b,#171820);border:1px solid var(--line)}
+.profileHead small{color:#ffaca3;letter-spacing:1.7px}
+.profileHead h2{font-size:clamp(24px,3.5vw,42px);letter-spacing:-.055em}
+.profileHead .monogram{background:linear-gradient(145deg,#ffc8aa,#ff716c);box-shadow:0 0 0 5px #ffffff12;border:2px solid #ffdfd647}
+.coverFan{display:flex;justify-content:center;align-items:center;margin:0 4% 0 auto;flex:none}
+.coverFan img{width:100px;aspect-ratio:2/3;border-radius:10px;box-shadow:0 10px 26px #0009;object-fit:cover;transform:rotate(-10deg);border:1px solid #ffffff36}
+.coverFan img+img{margin-left:-33px;transform:translateY(-8px);z-index:1}
+.coverFan img:nth-child(3){transform:rotate(11deg);z-index:0}
+.listSwitcher{display:flex;gap:36px;border-bottom:1px solid var(--line);margin-top:12px}
+.listSwitcher button{padding:18px 2px;color:var(--dim);font-size:16px;border-bottom:3px solid transparent}
+.listSwitcher button[aria-pressed=true]{color:white;border-color:var(--accent)}
+.listSwitcher button[aria-pressed=true] svg{color:var(--accent)}
+.listSwitcher span:not(:empty){background:#ffffff12;border-radius:20px;font-size:12px;padding:3px 9px}
+.listSwitcher span:empty{display:none}
+.friendPage .heading{margin-top:22px}
+.friendPage input{width:230px}
+.friendPage ol,.savedGrid{margin-top:20px}
+.friendPage .rankLine{border:1px solid var(--line);transition:background .2s}
+.rankLine strong{display:grid;place-items:center;border-radius:50%;background:#94edc511;border:1px solid #94edc544;width:54px;height:54px;font-size:18px}
+.savedGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px 18px}
+.savedGrid .tile{min-width:0;transition:transform .2s}
+.savedGrid .tile:hover{transform:translateY(-3px)}
+@media(max-width:850px){.savedGrid{grid-template-columns:repeat(4,minmax(0,1fr))}.coverFan img{width:75px}}
+@media(max-width:620px){
+.profileHead{padding:24px 20px;min-height:146px;gap:15px}
+.coverFan{display:none}
+.listSwitcher{gap:16px;justify-content:space-between}
+.listSwitcher button{font-size:14px;gap:6px}
+.listSwitcher button svg{width:16px}
+.friendPage input{width:100%}
+.savedGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+.rankLine strong{width:40px;height:40px;font-size:14px}
+}
+@media(max-width:390px){.listSwitcher button svg{display:none}}

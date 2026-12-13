@@ -10,8 +10,18 @@ export default function Detail({
   film: Film;
   dismiss?: () => void;
 }) {
-  const { account, dialogs, controls, entries, ranked, busy, save, error } =
-    useTitleActions();
+  const {
+    ratingVersion,
+    rerank,
+    account,
+    dialogs,
+    controls,
+    entries,
+    ranked,
+    busy,
+    save,
+    error,
+  } = useTitleActions();
   const mine = ranked.find((x) => x.id === film.id);
   function back() {
     if (dismiss) return dismiss();
@@ -61,22 +71,31 @@ export default function Detail({
               <strong className="vote">{score(mine, ranked)} / 10</strong>
             </div>
             {mine.note && <p>{mine.note}</p>}
-            <button
-              disabled={busy}
-              onClick={() => {
-                if (
-                  confirm(
-                    "Remove this ranking and review from your library? Shared posts must be deleted separately under Account → Manage sharing.",
+            <div className="actions" style={{ marginTop: 16, gap: 20 }}>
+              <button
+                className="secondary"
+                disabled={busy}
+                onClick={() => rerank(film)}
+              >
+                Re-rank
+              </button>
+              <button
+                disabled={busy}
+                onClick={() => {
+                  if (
+                    confirm(
+                      "Remove this ranking and review from your library? Shared posts must be deleted separately under Account → Manage sharing.",
+                    )
                   )
-                )
-                  void save(entries.filter((x) => x.id !== film.id));
-              }}
-            >
-              Remove ranking
-            </button>
+                    void save(entries.filter((x) => x.id !== film.id));
+                }}
+              >
+                Remove ranking
+              </button>
+            </div>
           </section>
         )}
-        <Ratings key={(account?.id ?? "guest") + Boolean(mine)} film={film} />
+        <Ratings key={(account?.id ?? "guest") + ratingVersion} film={film} />
         {dialogs}
       </main>
     </div>
