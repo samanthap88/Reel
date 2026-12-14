@@ -706,8 +706,13 @@ export default function Reel({
             )}
           </>
         )}
-        {browse && filter !== 2 && <MovieChart card={card} ranked={ranked} />}
-        {browse && filter !== 1 && <Shows card={card} />}
+        {browse && (filter === 1 ? (
+          <MovieChart card={card} ranked={ranked} />
+        ) : (
+          <Shows card={card}>
+            {filter === 0 && <MovieChart card={card} ranked={ranked} />}
+          </Shows>
+        ))}
         <footer>
           <button onClick={() => open("credits")}>Credits</button>
         </footer>

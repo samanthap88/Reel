@@ -55,6 +55,7 @@ mount();
 const click = (name) => fireEvent.click(screen.getByRole("button", { name }));
 
 await screen.findByText("weekly");
+assert.ok(document.querySelector(".weekly + .lifetime"));
 
 await screen.findByText("The Shawshank Redemption", { selector: "strong" });
 await waitFor(() =>

@@ -143,7 +143,7 @@ export function MovieChart({ card, ranked }: { card: Card; ranked: Film[] }) {
     </section>
   );
 }
-export function Shows({ card }: { card: Card }) {
+export function Shows({ card, children }: { card: Card; children?: ReactNode }) {
   const [genre, filter] = useState("");
 
   const names = Object.keys(genres);
@@ -171,8 +171,8 @@ export function Shows({ card }: { card: Card }) {
       ) : (
         <>
           {row("weekly")}
-          {names.slice(0, 2).map(row)}
-          {names.slice(2).map(row)}
+          {children}
+          {names.map(row)}
         </>
       )}
     </section>
